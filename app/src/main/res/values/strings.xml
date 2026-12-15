@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">ABVM School</string>
+    <string name="portal_title">ABVM School Portal</string>
+    <string name="school_full_name">Amar Bhartiya Vidhya Mandir Higher Secondary School</string>
+    <string name="school_short_tagline">Nursery to Class 12th • MP Board Affiliated</string>
+    <string name="school_address">Kheriya, Mehgaon, Bhind, Madhya Pradesh</string>
+    <string name="school_timings">Mon – Sat, 8:00 AM – 2:00 PM</string>
+    <string name="school_website_display">abvm.42web.io</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_dashboard">Dashboard</string>
+    <string name="tab_notice_board">Notice Board</string>
+    <string name="tab_school_website">Website</string>
+    <string name="tab_student_login">Student Login</string>
+
+    <!-- Top App Bar & Actions -->
+    <string name="cd_school_emblem">ABVM School Emblem</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="cd_refresh">Refresh</string>
+    <string name="action_student_staff_login">Student / Staff Login</string>
+    <string name="action_visit_school_website">Visit School Website</string>
+    <string name="action_view_all_notices">View All Notices</string>
+    <string name="action_open_portal">Open Full Portal</string>
+    <string name="action_open_exam_portal">Open Exam &amp; Results Portal</string>
+    <string name="action_open_admission_portal">Open Admission Portal</string>
+    <string name="action_open_in_maps">View Location in Maps</string>
+    <string name="action_share_notice">Share Notice</string>
+    <string name="action_retry">Retry Connection</string>
+    <string name="action_open_external">Open in Browser</string>
+    <string name="action_mark_all_read">Mark all read</string>
+    <string name="action_close">Close</string>
+
+    <!-- Hero Banner -->
+    <string name="hero_badge">ACADEMIC SESSION 2026–27</string>
+    <string name="hero_welcome_prefix">Welcome to</string>
+    <string name="hero_subtitle">Empowering students from Nursery to Class 12th with disciplined academics, modern facilities, and seamless digital portal access.</string>
+
+    <!-- Quick Access Section -->
+    <string name="section_quick_access">Quick Access</string>
+    <string name="section_quick_access_subtitle">Direct portal services for students, parents &amp; staff</string>
+    <string name="card_login_title">Student, Staff &amp; Admin Login</string>
+    <string name="card_login_desc">Direct role-based Weblizar portal sign-in</string>
+    <string name="card_website_title">Official Home Page</string>
+    <string name="card_website_desc">Browse the full ABVM school website</string>
+    <string name="card_exams_title">Admit Cards &amp; Results</string>
+    <string name="card_exams_desc">Hall tickets, timetables &amp; exam portals</string>
+    <string name="card_fees_title">Fee Structure &amp; Admission</string>
+    <string name="card_fees_desc">Class Nursery–12th admissions &amp; fees</string>
+
+    <!-- Notice Board -->
+    <string name="section_live_notices">Live Notice Board</string>
+    <string name="section_notices_subtitle">Latest circulars, exam schedules &amp; holidays</string>
+    <string name="notice_search_placeholder">Search circulars, exams, holidays…</string>
+    <string name="notice_empty_title">No Matching Notices</string>
+    <string name="notice_empty_subtitle">Try clearing your search filter or refresh to check the school portal for new circulars.</string>
+    <string name="notice_status_live">Live from abvm.42web.io</string>
+    <string name="notice_status_cached">School Circulars • Tap Live Site for Updates</string>
+    <string name="notice_status_syncing">Syncing notices…</string>
+
+    <!-- About Us Section -->
+    <string name="section_about_us">About Our School</string>
+    <string name="about_mission_title">Institutional Mission</string>
+    <string name="about_mission_body">Amar Bhartiya Vidhya Mandir Higher Secondary School is committed to nurturing academic excellence, character, and holistic growth from Class Nursery to Class 12th in a safe, supportive learning environment at Kheriya, Mehgaon.</string>
+    <string name="about_contact_title">Campus &amp; Contact</string>
+
+    <!-- WebView Controls -->
+    <string name="cd_web_back">Navigate back</string>
+    <string name="cd_web_forward">Navigate forward</string>
+    <string name="cd_web_reload">Reload page</string>
+    <string name="cd_web_home">Return to portal home</string>
+    <string name="cd_web_external">Open in external browser</string>
+    <string name="webview_error_title">Unable to Reach School Portal</string>
+    <string name="webview_error_subtitle">Please check your internet connection and tap Retry to reload the ABVM portal.</string>
+    <string name="webview_session_hint">Cookies &amp; local storage enabled for seamless login redirects</string>
+
+    <!-- Notifications Sheet -->
+    <string name="notifications_title">School Alerts &amp; Updates</string>
+    <string name="notifications_empty">You are all caught up with school notices.</string>
+</resources>

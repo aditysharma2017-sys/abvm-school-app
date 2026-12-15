@@ -1,0 +1,6 @@
+{
+  "name": "ABVM School",
+  "description": "Official school management portal for Amar Bhartiya Vidhya Mandir Higher Secondary School with dashboard, live notice board, school website, and student/staff login.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
